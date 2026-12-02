@@ -1,0 +1,20 @@
+{
+  "MSE-only LoRA": {
+    "n": 30,
+    "velocity_generated": 0.07754252851009369,
+    "velocity_ground_truth": 0.4023202061653137,
+    "temporal_std_generated": 0.009397697634994984,
+    "temporal_std_ground_truth": 0.11940863728523254,
+    "velocity_ratio": 0.19273833956585168,
+    "temporal_std_ratio": 0.07870199215611694
+  },
+  "Eq2 LoRA": {
+    "n": 30,
+    "velocity_generated": 0.029284097254276276,
+    "velocity_ground_truth": 0.4023202061653137,
+    "temporal_std_generated": 0.08161008358001709,
+    "temporal_std_ground_truth": 0.11940863728523254,
+    "velocity_ratio": 0.0727880350166738,
+    "temporal_std_ratio": 0.6834520972304065
+  }
+}

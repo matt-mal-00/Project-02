@@ -1,0 +1,41 @@
+{
+  "ground_truth": {
+    "BAS_std": 0.2244496337921095,
+    "BAS_peak": 0.8173463356973995,
+    "PFC_proxy": 1.0
+  },
+  "gt_vs_wrong_audio": {
+    "BAS_std": 0.24336010876297384,
+    "BAS_peak": 0.8153577057300461,
+    "PFC_proxy": 1.0
+  },
+  "white_noise": {
+    "BAS_std": 0.26147230831488005,
+    "BAS_peak": 0.824674378025442,
+    "PFC_proxy": 0.010414804219560161
+  },
+  "FID_proxy_gt_split_floor": 0.07393491782461536,
+  "FID_proxy_noise": 1.186041646073085,
+  "zeroshot": {
+    "BAS_std": 0.22761529623118404,
+    "BAS_peak": 0.8314800742992234,
+    "PFC_proxy": 1.0,
+    "FID_proxy": 0.8156331699174574,
+    "latency_s_per_4s_sequence_mean": 0.0033622377127708785,
+    "latency_s_std": 0.0007265589444084643,
+    "peak_vram_gb_inference": 0.063135232,
+    "BAS_std_wrong_audio_control": 0.2866120465950603,
+    "pairs": 94
+  },
+  "lora": {
+    "BAS_std": 0.24245837684670432,
+    "BAS_peak": 0.8541979061127997,
+    "PFC_proxy": 1.0,
+    "FID_proxy": 0.8210128972859809,
+    "latency_s_per_4s_sequence_mean": 0.004704675127661728,
+    "latency_s_std": 0.0010241251043839196,
+    "peak_vram_gb_inference": 0.065691136,
+    "BAS_std_wrong_audio_control": 0.23196962417012015,
+    "pairs": 94
+  }
+}

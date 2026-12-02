@@ -1,0 +1,10 @@
+{
+  "stage": "pretrain",
+  "steps": 5000,
+  "minutes": 21.584347502390543,
+  "peak_vram_gb": 0.27959808,
+  "trainable": 12687944,
+  "total": 12687944,
+  "trainable_pct": 100.0,
+  "n_train_seqs": 694
+}

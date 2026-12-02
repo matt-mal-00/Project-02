@@ -1,0 +1,10 @@
+{
+  "stage": "lora",
+  "steps": 3000,
+  "minutes": 12.809299679597219,
+  "peak_vram_gb": 0.120699392,
+  "trainable": 163840,
+  "total": 12851784,
+  "trainable_pct": 1.274842465450711,
+  "n_train_seqs": 174
+}
